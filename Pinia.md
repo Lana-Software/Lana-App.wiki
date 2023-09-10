@@ -7,7 +7,7 @@ I invite you to check out [this short video](https://vueschool.io/lessons/define
 
 Now some examples of how we're (or should be) implementing Pinia in this project:
 
-### _1 - Defining stores_
+### _Defining stores_
 Here we create an array that contains users information like their id and profile picture, aswell as some info about their most recent post, like the amount of comments and likes it had:
 ```js
 export let users_info: Array<user> = [ // We create the array users_info an make it accesible with export
