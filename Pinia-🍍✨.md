@@ -1,4 +1,4 @@
-## About🍍✨
+## About
 
 Pinia is your best friend when it comes to avoiding redundancy and unnecessary repeated calls in your code, Pinia's stores allow you to modify them without updating the page, and allow you to share states across different components.
 
