@@ -49,7 +49,11 @@ Output will look something like this:
    Duration  45ms
 ```
 
-If we want a more detailed report we can modify the config file (same config file as vite) like this:
+If we want a more detailed report we can modify the ``reporters`` property in the config file (same config file as vite), the different options are `` `` `` `` `` `` `` `` `` ``:
+
+```ts
+si
+```
 
 
 And if we want an even more detailed report we can run the test like ``vitest --ui`` wich will load up a ui in the browser, with super detailed info about the test:
